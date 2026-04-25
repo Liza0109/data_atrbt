@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 264px;
+    height: 291px;
+}
+.wrapper{
+    width: 1280px;
+    height: 1550px;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+nav{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+   justify-content: space-around;
+    padding: 50px;
+    background: #FFFFFF;
+}
+header{
+    width: 1280px;
+    height: 710px;
+    background-image: url(../img/изображение_viber_2026-04-25_19-12-45-617.jpg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   align-items: baseline;
+   gap: 10px;
+}
+header>h3{
+    width: 200px;
+    color: #E6493C;
+    font-size: 26px;
+}
+header>h1{
+font-size: 60px;
+}
+header>p{
+font-size: 20px;
+}
+header>button{
+    width: 145px;
+    height: 47px;
+    background: #FF3E2B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    margin-top: 62px;
+}
+main{
+width: 100%;
+height: 320px;
+background: #FFFFFF;
+display: flex;
+flex-direction: row;
+gap: 27px;
+ padding: 50px;
+}
+main>img{
+    width: 371px;
+    height: 160px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.main_item>p{
+    width: 190px;
+    margin: 220px 0 0 -1150px;
+    font-size: 23px;
+}
+.flowers{
+    width: 1200px;
+    height: 360px;
+    display: flex;
+    flex-direction: row;
+   justify-content: space-around;
+   text-align: center;
+    margin: 0 auto;
+}
+button{
+    width: 80px;
+    height: 20px;
+   background: #a97579;
+   color: #FFFFFF;
+   display: flex;
+   flex-direction: column;
+ margin-left: 92px;
+ border-radius: 5px;
+}
